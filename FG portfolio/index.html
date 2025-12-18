@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gokul | Frontend Developer & Automation Freelancer</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO -->
+  <meta name="description"
+        content="Gokul is a frontend developer & automation freelancer building fast, modern websites and automation tools for startups and businesses." />
+
+  <meta name="keywords"
+        content="Frontend Developer, Web Developer, Automation Freelancer, HTML CSS JavaScript, Python Automation, API Developer" />
+
+  <meta name="author" content="Gokul" />
+
+  <!-- Open Graph (WhatsApp / LinkedIn preview) -->
+  <meta property="og:title" content="Gokul — Developer & Freelancer" />
+  <meta property="og:description"
+        content="I build fast, modern websites and automation tools that help businesses grow." />
+  <meta property="og:image" content="images/profile.jpg" />
+  <meta property="og:type" content="website" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/profile.jpg" />
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="dark">
+
+<!-- Scroll Progress -->
+<div id="scrollProgress"></div>
+
+<!-- Cursor Glow -->
+<div class="cursor-glow"></div>
+
+<!-- ================= HEADER ================= -->
+<header class="topbar" id="navbar">
+  <div class="brand">
+    <div class="logo"></div>
+    <span>Gokul</span>
+  </div>
+
+  <nav class="nav desktop-nav">
+    <a href="#home" class="active">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+    <a class="nav-btn" href="#contact">Hire Me</a>
+  </nav>
+
+  <div class="header-actions">
+    <button id="themeToggle" class="theme-toggle">☀️</button>
+
+    <button class="menu-btn" id="menuBtn">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= MOBILE MENU ================= -->
+<div id="mobileMenu" class="mobile-menu">
+  <nav class="mobile-nav">
+    <a href="#home">Home</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div>
+
+
+<!-- ================= HERO ================= -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <h1>Hello!! — I'm <span>Gokul</span></h1>
+    <p class="subtitle">Frontend Developer • Automation • APIs • Debugging</p>
+    <p class="desc">
+  I help startups and small businesses build fast, modern websites
+  and automation tools that save time, increase conversions,
+  and look premium.
+</p>
+
+    <div class="buttons">
+      <a class="btn primary" href="#projects">See Projects</a>
+      <a class="btn ghost" href="#contact">Hire Me</a>
+    </div>
+  </div>
+
+  <div class="glass-card">
+    <h3>Friendly Login Demo</h3>
+    <p>HTML • CSS • Responsive</p>
+    <a href="#">Open Demo →</a>
+  </div>
+</section>
+<!-- ================= SERVICES ================= -->
+<section class="section">
+  <h2>Services</h2>
+
+  <div class="grid">
+    <div class="card">
+      🌐 Website Development  
+      <span>Landing pages, portfolios, business sites</span>
+    </div>
+
+    <div class="card">
+      ⚙️ Automation Scripts  
+      <span>Python automation, CSV, file handling</span>
+    </div>
+
+    <div class="card">
+      🔌 API Integration  
+      <span>REST APIs, backend connections</span>
+    </div>
+  </div>
+</section>
+<!-- ================= PROJECTS ================= -->
+<section id="projects" class="section visible">
+  <h2>Projects</h2>
+
+  <div class="card project"
+  data-title="Login Page"
+  data-desc="Animated modern login UI with validation and effects."
+  data-tech="HTML • CSS • JavaScript"
+  data-live="#"
+  data-git="#">
+  Login Page<br><span>Animated UI</span>
+</div>
+
+<div class="card project"
+  data-title="Weather API"
+  data-desc="Weather application using public REST API."
+  data-tech="JavaScript • API • Fetch"
+  data-live="#"
+  data-git="#">
+  Weather API<br><span>API integration</span>
+</div>
+
+<div class="card project"
+  data-title="Python Automation"
+  data-desc="Automates CSV & file processing tasks."
+  data-tech="Python • Automation"
+  data-live="#"
+  data-git="#">
+  Python Automation<br><span>CSV & files</span>
+</div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills" class="section visible">
+  <h2>Skills</h2>
+
+  <div class="grid">
+    <div class="chip">HTML • CSS • JavaScript</div>
+    <div class="chip">Python Automation</div>
+    <div class="chip">REST APIs</div>
+    <div class="chip">C Debugging</div>
+  </div>
+</section>
+<!-- ================= PRICING ================= -->
+<section id="pricing" class="section pricing">
+  <h2>Pricing</h2>
+  <p class="section-desc">
+    Simple, transparent pricing — no hidden costs.
+  </p>
+
+  <div class="grid pricing-grid">
+    <div class="price-card">
+      <h3>Starter</h3>
+      <p class="price">₹3,999</p>
+      <ul>
+        <li>✔ 1 Page Website</li>
+        <li>✔ Responsive Design</li>
+        <li>✔ Basic Animations</li>
+        <li>✔ Delivery in 3 Days</li>
+      </ul>
+      <a href="#contact" class="btn primary">Get Started</a>
+    </div>
+
+    <div class="price-card highlight">
+      <h3>Professional</h3>
+      <p class="price">₹9,999</p>
+      <ul>
+        <li>✔ Multi-page Website</li>
+        <li>✔ Premium UI Animations</li>
+        <li>✔ Dark / Light Mode</li>
+        <li>✔ Contact Form</li>
+        <li>✔ Delivery in 5 Days</li>
+      </ul>
+      <a href="#contact" class="btn primary">Most Popular</a>
+    </div>
+
+    <div class="price-card">
+      <h3>Automation</h3>
+      <p class="price">From ₹5,000</p>
+      <ul>
+        <li>✔ Python Automation</li>
+        <li>✔ API Integration</li>
+        <li>✔ CSV / File Handling</li>
+        <li>✔ Custom Requirement</li>
+      </ul>
+      <a href="#contact" class="btn primary">Discuss</a>
+    </div>
+  </div>
+</section>
+<!-- ================= WHY HIRE ME ================= -->
+<section id="trust" class="section trust">
+  <h2>Why Hire Me?</h2>
+
+  <div class="trust-grid">
+    <div class="trust-card">
+      <h3>⚡ Fast Delivery</h3>
+      <p>
+        Clean code, modern UI, and on-time delivery.
+        I respect deadlines like a professional.
+      </p>
+    </div>
+
+    <div class="trust-card">
+      <h3>🎯 Business Focused</h3>
+      <p>
+        I don’t just build websites — I build solutions
+        that increase conversions and save time.
+      </p>
+    </div>
+
+    <div class="trust-card">
+      <h3>🔧 Full Support</h3>
+      <p>
+        Post-delivery support, bug fixes, and guidance
+        included. You’re not left alone.
+      </p>
+    </div>
+
+    <div class="trust-card">
+      <h3>💯 Honest Pricing</h3>
+      <p>
+        Clear pricing. No hidden charges.
+        Pay only for real value.
+      </p>
+    </div>
+  </div>
+</section>
+<!-- ================= TESTIMONIALS ================= -->
+<section id="testimonials" class="section testimonials">
+  <h2>What People Say</h2>
+
+  <div class="testimonial-grid">
+    <div class="testimonial-card">
+      <p>
+        “Gokul delivered exactly what I needed. Clean UI,
+        smooth animations, and great communication.”
+      </p>
+      <span>— Startup Founder</span>
+    </div>
+
+    <div class="testimonial-card">
+      <p>
+        “Very professional and fast. The automation saved
+        us hours of manual work.”
+      </p>
+      <span>— Small Business Owner</span>
+    </div>
+
+    <div class="testimonial-card">
+      <p>
+        “Strong technical skills and clear explanations.
+        Highly recommended.”
+      </p>
+      <span>— College Project Client</span>
+    </div>
+  </div>
+</section>
+<!-- ================= CONTACT ================= -->
+<section id="contact" class="section visible">
+  <h2>Contact</h2>
+
+  <div class="contact-grid">
+    <form class="form">
+      <input type="text" placeholder="Your name" required />
+      <input type="email" placeholder="Email address" required />
+      <textarea placeholder="Your message"></textarea>
+      <button class="btn primary" type="submit">
+  🚀 Start Your Project
+</button>
+<a
+  href="https://wa.me/919994437394"
+  target="_blank"
+  class="btn primary"
+  style="margin-top:16px; display:inline-block;"
+>
+  💬 Chat on WhatsApp
+</a>
+
+    </form>
+
+    <div class="glass-card">
+      <p><b>Email:</b> gokuluniverse.ll@gmail.com</p>
+      <p><b>Phone:</b> +91-9994437394</p>
+      <p><b>Location:</b> India</p>
+    </div>
+  </div>
+</section>
+<!-- ================= FINAL CTA ================= -->
+<section class="section final-cta">
+  <h2>Ready to Start Your Project?</h2>
+  <p>
+    Let’s build something fast, modern, and effective.
+    Message me and get a free consultation.
+  </p>
+
+  <div class="cta-buttons">
+    <a href="mailto:gokuluniverse.ll@gmail.com" class="btn primary">
+      Email Me
+    </a>
+    <a href="https://wa.me/919994437394" target="_blank" class="btn ghost">
+      WhatsApp Me
+    </a>
+  </div>
+</section>
+<footer>
+  © 2025 Gokul ❤️  | Frontend Developer & Automation Specialist
+</footer>
+<script src="main.js"></script>
+<!-- ===== PROFILE IMAGE MODAL ===== -->
+<div id="profileModal" class="profile-modal">
+  <img src="images/profile.jpg" alt="Gokul Profile" />
+</div>
+<!-- ================= PROJECT MODAL ================= -->
+<div class="project-modal" id="projectModal">
+  <div class="project-modal-content">
+    <span class="close-modal" id="closeProject">&times;</span>
+
+    <h3 id="projectTitle">Project Title</h3>
+    <p id="projectDesc">Project description here...</p>
+
+    <p class="tech" id="projectTech">HTML • CSS • JS</p>
+
+    <div class="modal-actions">
+      <a id="projectLive" href="#" target="_blank" class="btn primary">Live Demo</a>
+      <a id="projectGit" href="#" target="_blank" class="btn ghost">GitHub</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
